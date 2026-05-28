@@ -1,0 +1,102 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\Desktop\\NewWIndowsForm\\DemoFinal\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{5AE22E98-E25F-4592-AF25-1559EE72103D}|DemoFinal\\DemoFinal.csproj|d:\\desktop\\newwindowsform\\demofinal\\demofinal\\guestform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5AE22E98-E25F-4592-AF25-1559EE72103D}|DemoFinal\\DemoFinal.csproj|solutionrelative:demofinal\\guestform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5AE22E98-E25F-4592-AF25-1559EE72103D}|DemoFinal\\DemoFinal.csproj|d:\\desktop\\newwindowsform\\demofinal\\demofinal\\guestform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{5AE22E98-E25F-4592-AF25-1559EE72103D}|DemoFinal\\DemoFinal.csproj|solutionrelative:demofinal\\guestform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5AE22E98-E25F-4592-AF25-1559EE72103D}|DemoFinal\\DemoFinal.csproj|D:\\Desktop\\NewWIndowsForm\\DemoFinal\\demofinal\\loginform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{5AE22E98-E25F-4592-AF25-1559EE72103D}|DemoFinal\\DemoFinal.csproj|solutionrelative:demofinal\\loginform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5AE22E98-E25F-4592-AF25-1559EE72103D}|DemoFinal\\DemoFinal.csproj|d:\\desktop\\newwindowsform\\demofinal\\demofinal\\loginform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5AE22E98-E25F-4592-AF25-1559EE72103D}|DemoFinal\\DemoFinal.csproj|solutionrelative:demofinal\\loginform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5AE22E98-E25F-4592-AF25-1559EE72103D}|DemoFinal\\DemoFinal.csproj|D:\\Desktop\\NewWIndowsForm\\DemoFinal\\demofinal\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5AE22E98-E25F-4592-AF25-1559EE72103D}|DemoFinal\\DemoFinal.csproj|solutionrelative:demofinal\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 1,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedHeight": 246,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "GuestForm.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "DocumentMoniker": "D:\\Desktop\\NewWIndowsForm\\DemoFinal\\DemoFinal\\GuestForm.cs",
+              "RelativeDocumentMoniker": "DemoFinal\\GuestForm.cs",
+              "ToolTip": "D:\\Desktop\\NewWIndowsForm\\DemoFinal\\DemoFinal\\GuestForm.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "RelativeToolTip": "DemoFinal\\GuestForm.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-28T20:35:27.867Z",
+              "EditorCaption": " [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "GuestForm.cs",
+              "DocumentMoniker": "D:\\Desktop\\NewWIndowsForm\\DemoFinal\\DemoFinal\\GuestForm.cs",
+              "RelativeDocumentMoniker": "DemoFinal\\GuestForm.cs",
+              "ToolTip": "D:\\Desktop\\NewWIndowsForm\\DemoFinal\\DemoFinal\\GuestForm.cs",
+              "RelativeToolTip": "DemoFinal\\GuestForm.cs",
+              "ViewState": "AgIAABEAAAAAAAAAAAAkwCgAAAAfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-28T20:33:51.217Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "LogInForm.cs",
+              "DocumentMoniker": "D:\\Desktop\\NewWIndowsForm\\DemoFinal\\DemoFinal\\LogInForm.cs",
+              "RelativeDocumentMoniker": "DemoFinal\\LogInForm.cs",
+              "ToolTip": "D:\\Desktop\\NewWIndowsForm\\DemoFinal\\DemoFinal\\LogInForm.cs",
+              "RelativeToolTip": "DemoFinal\\LogInForm.cs",
+              "ViewState": "AgIAACYAAAAAAAAAAAAAAEMAAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-22T11:16:15.434Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "LogInForm.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "DocumentMoniker": "D:\\Desktop\\NewWIndowsForm\\DemoFinal\\DemoFinal\\LogInForm.cs",
+              "RelativeDocumentMoniker": "DemoFinal\\LogInForm.cs",
+              "ToolTip": "D:\\Desktop\\NewWIndowsForm\\DemoFinal\\DemoFinal\\LogInForm.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "RelativeToolTip": "DemoFinal\\LogInForm.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-22T11:15:01.926Z",
+              "EditorCaption": " [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\Desktop\\NewWIndowsForm\\DemoFinal\\DemoFinal\\Program.cs",
+              "RelativeDocumentMoniker": "DemoFinal\\Program.cs",
+              "ToolTip": "D:\\Desktop\\NewWIndowsForm\\DemoFinal\\DemoFinal\\Program.cs",
+              "RelativeToolTip": "DemoFinal\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAArAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-22T11:14:39.221Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
